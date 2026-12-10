@@ -1,0 +1,26 @@
+[
+    {
+        "invoice_id": "JSON-101",
+        "date": "10.12.2026",
+        "client_name": "ООО «Альфа-Дизайн»",
+        "client_email": "design@alpha.ru",
+        "description": "Разработка фирменного стиля и логотипа",
+        "amount": "55000"
+    },
+    {
+        "invoice_id": "JSON-102",
+        "date": "11.12.2026",
+        "client_name": "ИП Смирнов А.В.",
+        "client_email": "smirnov.av@mail.ru",
+        "description": "Настройка контекстной рекламы",
+        "amount": "28000"
+    },
+    {
+        "invoice_id": "JSON-103",
+        "date": "12.12.2026",
+        "client_name": "Студия «Креатив»",
+        "client_email": "hello@creative-studio.ru",
+        "description": "Аудит UX/UI интерфейса приложения",
+        "amount": "35000"
+    }
+]
