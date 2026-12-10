@@ -1,3 +1,4 @@
 invoice_id,date,client_name,client_email,description,amount
 INV-001,10.12.2026,Иван Иванов,ivan@example.com,Разработка сайта,45000
 INV-002,11.12.2026,ООО Вектор,info@vector.ru,Настройка сервера,15000
+INV-003,12.12.2026,Анна Петрова,anna@example.com,Аудит безопасности,25000
